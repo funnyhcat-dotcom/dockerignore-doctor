@@ -1,0 +1,3 @@
+# too small
+node_modules
+!.env
